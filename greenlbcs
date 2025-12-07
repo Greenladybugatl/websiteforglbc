@@ -1,0 +1,25 @@
+/ (root)
+│
+├── index.html
+├── pricing.html
+├── services.html
+├── about.html
+├── contact.html
+├── booking.html
+│
+├── /assets
+│     ├── logo.png
+│     ├── background.webp
+│     ├── hero-banner.webp
+│     └── favicon.ico
+│
+├── /css
+│     └── styles.css
+│
+├── /js
+│     ├── booking.js
+│     ├── app.js
+│     └── form-handler.js
+│
+├── README.md
+└── vercel.json
